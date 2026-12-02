@@ -1,5 +1,16 @@
 # Changelog
 
+## [0.1.38](https://github.com/cloudquery/plugin-sdk-javascript/compare/v0.1.37...v0.1.38) (2026-12-02)
+
+
+### Bug Fixes
+
+* **deps:** Update dependency @cloudquery/plugin-pb-javascript to ^0.0.43 ([#455](https://github.com/cloudquery/plugin-sdk-javascript/issues/455)) ([836e3da](https://github.com/cloudquery/plugin-sdk-javascript/commit/836e3da5e564788b1b50ac70a30e39995417ba82))
+* **deps:** Update dependency @vercel/nft to v1.11.12 ([#460](https://github.com/cloudquery/plugin-sdk-javascript/issues/460)) ([05d26c5](https://github.com/cloudquery/plugin-sdk-javascript/commit/05d26c57097d88ae2909c6d1b8b65a02e8d51c93))
+* **deps:** Update dependency eslint-plugin-unicorn to v80 ([#463](https://github.com/cloudquery/plugin-sdk-javascript/issues/463)) ([941c95c](https://github.com/cloudquery/plugin-sdk-javascript/commit/941c95c6d569a330f51e0a87c36a572f66a747fa))
+* **deps:** Update Node.js to v26.13.1 ([#461](https://github.com/cloudquery/plugin-sdk-javascript/issues/461)) ([f493e7c](https://github.com/cloudquery/plugin-sdk-javascript/commit/f493e7cf88d9a154ff9b9cb7e61573a786c43201))
+* **deps:** Update pnpm to v12.23.0 ([#462](https://github.com/cloudquery/plugin-sdk-javascript/issues/462)) ([70f2d9c](https://github.com/cloudquery/plugin-sdk-javascript/commit/70f2d9ccb4972f0a44fbe2e025b4c52e7901d077))
+
 ## [0.1.37](https://github.com/cloudquery/plugin-sdk-javascript/compare/v0.1.36...v0.1.37) (2026-11-02)
 
 
