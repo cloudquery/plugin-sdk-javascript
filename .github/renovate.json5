@@ -1,3 +1,9 @@
 {
   extends: ["github>cloudquery/.github//.github/renovate-node-default.json5"],
+  packageRules: [
+    {
+      matchPackageNames: ["oxlint", "oxlint-tsgolint"],
+      groupName: "oxlint packages",
+    },
+  ],
 }

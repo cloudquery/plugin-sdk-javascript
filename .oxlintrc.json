@@ -472,7 +472,23 @@
     "typescript/no-unnecessary-boolean-literal-compare": "error",
     "typescript/no-unnecessary-type-conversion": "error",
     "typescript/prefer-regexp-exec": "error",
-    "typescript/prefer-for-of": "error"
+    "typescript/prefer-for-of": "error",
+    "unicorn-js/consistent-class-member-order": "error",
+    "unicorn-js/no-boolean-sort-comparator": "error",
+    "unicorn-js/no-collection-bracket-access": "error",
+    "unicorn-js/no-invalid-argument-count": "error",
+    "unicorn-js/no-non-function-verb-prefix": "error",
+    "unicorn-js/no-nonstandard-builtin-properties": "error",
+    "unicorn-js/no-shorthand-property-overrides": "error",
+    "unicorn-js/no-transition-all": "error",
+    "unicorn-js/no-undeclared-class-members": "error",
+    "unicorn-js/no-unsafe-promise-all-settled-values": "error",
+    "unicorn-js/no-useless-template-literals": "error",
+    "unicorn-js/require-proxy-trap-boolean-return": "error",
+    "unicorn-js/require-spread-parentheses": "error",
+    "unicorn-js/no-useless-iterator-to-array": "error",
+    "no-useless-assignment": "error",
+    "promise/no-return-in-finally": "warn"
   },
   "overrides": [
     {
