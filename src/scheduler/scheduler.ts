@@ -248,7 +248,6 @@ export const sync = async ({
 }: Options) => {
   for (const table of flattenTables(tables)) {
     logger.info(`sending migrate message for table ${table.name}`);
-    // eslint-disable-next-line @typescript-eslint/naming-convention
     stream.write(new SyncResponse({ migrate_table: new MigrateTable({ table: encodeTable(table) }) }));
   }
 

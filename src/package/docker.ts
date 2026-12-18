@@ -52,7 +52,6 @@ const writeTablesJSON = async (logger: Logger, outputDirectory: string, plugin: 
       name,
       title,
       description,
-      // eslint-disable-next-line @typescript-eslint/naming-convention
       is_incremental: isIncremental,
       parent: parent && parent.name,
       relations: relations.map((relation) => relation.name),
@@ -61,11 +60,8 @@ const writeTablesJSON = async (logger: Logger, outputDirectory: string, plugin: 
           name,
           description,
           type: type.toString(),
-          // eslint-disable-next-line @typescript-eslint/naming-convention
           incremental_key: incrementalKey,
-          // eslint-disable-next-line @typescript-eslint/naming-convention
           not_null: notNull,
-          // eslint-disable-next-line @typescript-eslint/naming-convention
           primary_key: primaryKey,
           unique,
         };
@@ -105,7 +101,6 @@ const writePackageJSON = async (
     packageJsonPath,
     JSON.stringify(
       {
-        // eslint-disable-next-line @typescript-eslint/naming-convention
         schema_version: 1,
         name: plugin.name(),
         team: plugin.team(),
@@ -113,9 +108,7 @@ const writePackageJSON = async (
         version: pluginVersion,
         message: message,
         protocols: [3],
-        // eslint-disable-next-line @typescript-eslint/naming-convention
         supported_targets: supportedTargets,
-        // eslint-disable-next-line @typescript-eslint/naming-convention
         package_type: 'docker',
       },
       null,
@@ -167,7 +160,6 @@ const buildDockerfile = async (
       logger.debug(`Running command 'docker ${dockerSaveArguments.join(' ')}'`);
       await runDockerCommand(logger, dockerSaveArguments, pluginDirectory);
       const checksum = await computeHash(imagePath);
-      // eslint-disable-next-line @typescript-eslint/naming-convention
       return { os, arch, path: imageTar, checksum, docker_image_tag: imageTag };
     },
     { concurrency: 1 },
