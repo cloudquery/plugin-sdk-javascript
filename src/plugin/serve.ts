@@ -80,13 +80,11 @@ export const createServeCommand = (plugin: Plugin) => {
                 'message that summarizes what is new or changed in this version. Use @<file> to read from file. Supports markdown.',
               demandOption: true,
             },
-            // eslint-disable-next-line @typescript-eslint/naming-convention
             'dist-dir': {
               alias: 'D',
               type: 'string',
               description: 'dist directory to output the built plugin. (default: <plugin_directory>/dist)',
             },
-            // eslint-disable-next-line @typescript-eslint/naming-convention
             'docs-dir': {
               type: 'string',
               description:
@@ -128,7 +126,6 @@ export const createServeCommand = (plugin: Plugin) => {
       },
     )
     .options({
-      // eslint-disable-next-line @typescript-eslint/naming-convention
       'log-level': {
         alias: 'l',
         type: 'string',
@@ -136,7 +133,6 @@ export const createServeCommand = (plugin: Plugin) => {
         description: 'log level',
         default: 'info',
       },
-      // eslint-disable-next-line @typescript-eslint/naming-convention
       'log-format': {
         alias: 'f',
         type: 'string',
@@ -149,19 +145,16 @@ export const createServeCommand = (plugin: Plugin) => {
         description: 'enable sentry reporting. Pass `--no-sentry` to disable.',
         default: true,
       },
-      // eslint-disable-next-line @typescript-eslint/naming-convention
       'otel-endpoint': {
         type: 'string',
         description: 'OpenTelemetry collector endpoint',
         default: '',
       },
-      // eslint-disable-next-line @typescript-eslint/naming-convention
       'otel-endpoint-insecure': {
         type: 'boolean',
         description: 'use Open Telemetry HTTP endpoint (for development only)',
         default: false,
       },
-      // eslint-disable-next-line @typescript-eslint/naming-convention
       'telemetry-level': {
         type: 'string',
         description: 'CQ Telemetry level',
