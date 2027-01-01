@@ -105,7 +105,7 @@
     "yargs": "^18.0.0"
   },
   "overrides": {
-    "@vercel/nft": "1.11.12"
+    "@vercel/nft": "1.11.23"
   },
   "packageManager": "pnpm@12.23.0"
 }
